@@ -1,0 +1,127 @@
+body{
+    min-width: 87vh;
+}
+.container{
+    width: 1300px;
+    height: 730px;
+left: 200px;
+    margin: 100px auto;
+    background: white;
+    position: relative;
+}
+
+.leftbox {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 600px;
+    height: 400px;
+}
+.leftbox img{
+    width: 100%;
+    height: 100%;
+}
+.menu{
+    position: absolute;
+    top: 55px;
+    left: 55px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    color: white;
+}
+.menu h1{
+    font-size: 24px;
+}
+
+.menu ul{
+    display: flex;
+    gap: 35px;
+     list-style: none;
+}
+.menu li{
+    font-size: 14px;
+}
+
+.rightbox{
+    position: absolute;
+    top: 0;
+    right: 90px;
+width: 40%;
+height: 67%;
+padding: 105px 80px;
+}
+
+.rightbox h1{
+    font-size: 37px;
+    margin-bottom: 30px;
+}
+.rightbox p{
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.rightbox h3{
+    letter-spacing: 7px;
+    font-size: 13px;
+}
+
+.arrows{
+    position: absolute;
+    left: 600px;
+    top: 328px;
+    width: 145px;
+    height: 73px;
+    
+    display: flex;
+}
+.arrows button{
+    width: 50%;
+    height: 100%;
+    cursor: pointer;
+    border: none;
+    background: black;
+    color: white;
+    font-size: 35px;
+}
+.bottomphoto{
+    position: absolute;
+    left: 0;
+top: 400px;
+    width: 450px;
+    height:300px;
+}
+.bottomphoto img{
+    width: 100%;
+    height: 100%;
+}
+
+.about{
+    position: absolute;
+    bottom: 100px;
+    width: 200px;
+    left: 28em;
+    padding: 55px 45px;
+}
+.about h2{
+    font-size: 14px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.about p{
+    font-size: 14px;
+    
+}
+.chair{
+    position: absolute;
+    left: 745px;
+    width: 450px;
+    height:300px;
+    top: 400px;
+}
+
+.chair img{
+    width: 100%;
+    height: 100%;
+}
